@@ -1,0 +1,12 @@
+[versions]
+junit = "6.0.0"
+selenide = "7.19.3"
+slf4j = "2.0.20"
+
+[libraries]
+junit-bom = { module = "org.junit:junit-bom", version.ref = "junit" }
+junit = { module = "org.junit.jupiter:junit-jupiter" }
+junit-platform = { module = "org.junit.platform:junit-platform-launcher" }
+selenide = { module = "com.codeborne:selenide", version.ref = "selenide" }
+slf4j-bom = { module = "org.slf4j:slf4j-bom", version.ref = "slf4j" }
+slf4j = { module = "org.slf4j:slf4j-api" }

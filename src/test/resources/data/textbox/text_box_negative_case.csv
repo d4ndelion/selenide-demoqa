@@ -1,0 +1,9 @@
+caseName,fullName,email,currentAddress,permanentAddress
+Отсутствие "@" у почты,John Doe,johndoe.com,New York,New York
+Отсутствие имени почтового ящика,John Doe,@doe.com,New York,New York
+Отсутствие доменной зоны,John Doe,john@doe,New York,New York
+Короткая доменная зона у почты,John Doe,john@doe.a,New York,New York
+Почта на кириллице,John Doe,джон@доу.ру,New York,New York
+Пробел в почте,John Doe,john @doe.com,New York,New York
+Сложный домен у почты,John Doe,john.doe+1@new.york.com,New York,New York
+

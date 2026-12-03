@@ -1,0 +1,7 @@
+caseName,fullName,email,currentAddress,permanentAddress
+Все поля пустые,,,,
+Иньекция скрипта XSS,<script>alert(1)<script>,john@doe.com,New York,New York
+Все поля валидны,John Doe,john@doe.com,New York,New York
+Кириллица и спецсимволы,Джон Д'оу,john@doe.com,New York,New York
+Перенос в адресе,John Doe,john@doe.com,New York,New York\nTime Square
+Длинный адрес,John Doe,john@doe.com,New York,qwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwertqwert
